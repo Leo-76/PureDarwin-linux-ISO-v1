@@ -1,8 +1,7 @@
+
 # PureDarwin-linux-ISO-v1
 
-ISO live **Linux** (Debian 13, Xfce) avec un bureau d'allure macOS : barre du haut, dock, fond d'écran.
+ISO live **Linux** (Debian 13, Xfce) : barre du haut, dock, fond d'écran.
 
-- Téléchargez l'ISO dans l'onglet **Releases**, vérifiez-la avec `SHA256SUMS`.
-- Démarrage UEFI ou BIOS. Connexion automatique : `user` / mot de passe `live`.
-- **Testée sous QEMU uniquement** (pas encore sur clé USB ni sur PC).
-- ⚠ Elle contient des thèmes, icônes et un fond d'écran imitant ou reprenant l'apparence d'Apple : ne la redistribuez pas.
+
+<img width="842" height="528" alt="Capture d’écran 2026-12-09 à 14 34 42" src="https://github.com/user-attachments/assets/800c7f45-8131-4957-9ff9-55d4c5d66309" />
